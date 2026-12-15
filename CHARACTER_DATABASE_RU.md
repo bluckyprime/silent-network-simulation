@@ -1,0 +1,3 @@
+# БАЗА ПЕРСОНАЖЕЙ
+
+[CHARACTER DATABASE WILL BE INSERTED HERE]
